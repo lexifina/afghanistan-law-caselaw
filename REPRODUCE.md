@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's afcaselaw scripts: fetch.py lists the PDFs the Wayback Machine holds for supremecourt.gov.af (CDX API), keeps the Supreme Court's decision publication forms, downloads each archived copy once at a paced rate, re-maps the legacy Afghan fonts through the embedded fonts' own tables, reads the text layer with pdftotext and deletes the PDF. build.py dates each decision by the Solar Hijri session date it prints (converted to Gregorian), leaves out protected matters and duplicates, and writes one file and one commit per decision in decision-date order.
